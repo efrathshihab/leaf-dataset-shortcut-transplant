@@ -1,0 +1,16 @@
+index_15,class_15,class_13,index_13
+0,betel_healthy,betel_healthy,0
+1,betel_leaf_rot,betel_leaf_rot,1
+2,betel_leaf_spot,betel_leaf_spot,2
+3,rice_bacterial_leaf_blight,rice_bacterial_leaf_blight,3
+4,rice_bacterial_leaf_streak,rice_bacterial_leaf_streak,4
+5,rice_brown_spot,rice_brown_spot,5
+6,rice_healthy,rice_healthy,6
+7,rice_leaf_blast_A1,rice_leaf_blast,7
+8,rice_leaf_scald,rice_leaf_scald,8
+9,rice_sheath_blight_A1,rice_sheath_blight,9
+10,rice_tungro,rice_tungro,10
+11,tomato_diseased,tomato_diseased,11
+12,tomato_healthy,tomato_healthy,12
+13,rice_leaf_blast_A2,rice_leaf_blast,7
+14,rice_sheath_blight_A2,rice_sheath_blight,9
